@@ -6,3 +6,5 @@
 #### license
 #### summary
 #### description
+#### architecture
+#### operating system
