@@ -13,7 +13,7 @@ In summary, the plugin is capable of the following;
  * associating the RPM package files with appropriate RPM parameters, including name, version, release, dependencies,
    conflicts, obsoletes, 
  * RPM package signing
- * event scripts and triggers
+ * event script and trigger templates with [MVEL](http://mvel.codehaus.org/) 
  * operating system agnostic
 
 To apply the plugin, simply add the appropriate XML to the plugins tag within the relevant POM file.
