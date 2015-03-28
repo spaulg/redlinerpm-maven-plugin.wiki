@@ -7,8 +7,6 @@
       * [[group|configuration-default-parameters-group]]
       * [[destination|configuration-default-parameters-destination]]
    * [[Checking for missed files|Checking-for-missed-files]]
-      * [[Ignore files|configuration-missed-files]]
-      * [[Disabling checking|configuration-missed-files]]
 * [[Packages]]
    * [[Primary artefacts]]
    * [[Secondary artefacts]]
