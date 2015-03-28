@@ -1,6 +1,5 @@
 * [[Home|Home]]
 * [[Configuration|Configuration]]
-   * [[Checking for missed files|Checking-for-missed-files]]
    * [[Packages]]
       * [[RPM parameters|RPM-parameters]]
       * [[Package signing]]
