@@ -4,7 +4,6 @@
    * [[Default parameters|Default-parameters]]
    * [[Checking for missed files|Checking-for-missed-files]]
 * [[Packages]]
-   * [[Artefact names]]
    * [[RPM parameters]]
       * [[name|rpm-parameter-name]]
       * [[version|rpm-parameter-version]]
