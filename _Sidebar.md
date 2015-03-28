@@ -8,8 +8,6 @@
    * [[Package signing]]
    * [[Dependencies, obsoletes & conflicts]]
    * [[Scripting]]
-      * [[Events|scripting-events]]
-      * [[Triggers|scripting-triggers]]
    * [[Files]]
       * [[Matching files|files-includes]]
       * [[Excluding files|files-excludes]]
