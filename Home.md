@@ -1,7 +1,8 @@
 redlinerpm-maven-plugin is a maven plugin for packaging a maven project in to one or more RPM packages.
 
-The plugin uses the Redline RPM Java library, which is a Java based operating system agnostic package
-available from the Central repository. It is written to require Maven v3+ and Java 1.6+.
+The plugin uses the [Redline RPM Java library](http://redline-rpm.org/index.html), which is a Java based 
+operating system agnostic package available from the Central repository. It is written to require Maven v3+ 
+and Java 1.6+.
 
 The plugin is also available via the Maven Central repository, making it easy to integrate in to
 any existing maven project without having to download and install the plugin manually.
