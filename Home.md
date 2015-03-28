@@ -81,4 +81,5 @@ To apply the plugin, simply apply the following XML appropriately to your projec
  </project>
 ```
 
-Checkout out the [[configuration documentation|Configuration]] on how to apply the plugin to your maven project.
+Read the [[configuration documentation|Configuration]] on how to make further configuration changes specific 
+to your maven project.
