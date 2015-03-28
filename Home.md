@@ -75,6 +75,7 @@ To apply the plugin, simply add the appropriate XML to the plugins tag within th
             </plugin>
         </plugins>
     </build>
+ </project>
 ```
 
 Checkout out the [[configuration documentation|Configuration]] on how to apply the plugin to your maven project.
