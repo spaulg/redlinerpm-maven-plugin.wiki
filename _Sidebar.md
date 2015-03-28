@@ -1,6 +1,5 @@
 * [[Home|Home]]
 * [[Configuration|Configuration]]
-   * [[Default parameters|Default-parameters]]
    * [[Checking for missed files|Checking-for-missed-files]]
    * [[Packages]]
       * [[RPM parameters|RPM-parameters]]
