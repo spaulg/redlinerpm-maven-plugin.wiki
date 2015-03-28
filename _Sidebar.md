@@ -4,7 +4,7 @@
    * [[Default parameters|Default-parameters]]
    * [[Checking for missed files|Checking-for-missed-files]]
 * [[Packages]]
-   * [[RPM parameters|Package-RPM-parameters]]
+   * [[RPM parameters|RPM-parameters]]
       * [[name|rpm-parameter-name]]
       * [[version|rpm-parameter-version]]
       * [[release|rpm-parameter-release]]
