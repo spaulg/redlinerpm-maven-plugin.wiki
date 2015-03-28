@@ -1,6 +1,6 @@
 * [[Overview|overview]]
 * [[Configuration|configuration]]
-   * [[Setting the build path|Setting-a-build-path]]
+   * [[Setting the build path|Setting-the-build-path]]
    * [[Default parameters|Default-parameters]]
    * [[Checking for missed files|Checking-for-missed-files]]
 * [[Packages]]
