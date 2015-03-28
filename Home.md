@@ -4,8 +4,9 @@ The plugin uses the [Redline RPM Java library](http://redline-rpm.org/index.html
 operating system agnostic package available from the Central repository. It is written to require Maven v3+ 
 and Java 1.6+.
 
-The plugin is also available via the Maven Central repository, making it easy to integrate in to
-any existing maven project without having to download and install the plugin manually.
+The plugin is also available via the 
+[Maven Central repository](http://search.maven.org/#artifactdetails%7Cuk.co.codezen%7Credlinerpm-maven-plugin%7C1.0%7Cmaven-plugin), 
+making it easy to integrate in to any existing maven project without having to download and install the plugin manually.
 
 In summary, the plugin is capable of the following;
  * packaging a maven projects output files in to one or more RPM package files
