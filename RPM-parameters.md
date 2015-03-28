@@ -3,3 +3,6 @@
 #### release
 #### url
 #### group
+#### license
+#### summary
+#### description
