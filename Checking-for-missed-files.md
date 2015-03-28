@@ -1,1 +1,2 @@
-todo
+Ignoring files
+Disable checking
