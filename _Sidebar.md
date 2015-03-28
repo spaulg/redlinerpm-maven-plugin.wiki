@@ -1,7 +1,7 @@
 * [[Overview|overview]]
 * [[Configuration|configuration]]
    * [[Build path|configuration-build-path]]
-   * [[Default parameters|configuration-default-parameters]]
+   * [[Default parameters|Default-parameters]]
       * [[mode|configuration-default-parameters-mode]]
       * [[owner|configuration-default-parameters-owner]]
       * [[group|configuration-default-parameters-group]]
