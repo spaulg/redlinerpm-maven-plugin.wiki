@@ -8,3 +8,5 @@
 #### description
 #### architecture
 #### operating system
+#### build host name
+#### packager
