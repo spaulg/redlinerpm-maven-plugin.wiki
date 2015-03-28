@@ -10,8 +10,9 @@ making it easy to integrate in to any existing maven project without having to d
 
 In summary, the plugin is capable of the following;
  * packaging a maven projects output files in to one or more RPM package files
- * associating the RPM package files with appropriate RPM parameters, including name, version, release, dependencies,
-   conflicts, obsoletes, url group, license, summary, description, architecture, operating system, build host name, and packager 
+ * associating the RPM package files using Ant glob pattern matching, and with appropriate RPM parameters, 
+   including: name, version, release, dependencies, conflicts, obsoletes, url group, license, summary, description, 
+   architecture, operating system, build host name, and packager 
  * RPM package signing
  * event script and trigger templates with [MVEL](http://mvel.codehaus.org/) 
  * operating system agnostic
