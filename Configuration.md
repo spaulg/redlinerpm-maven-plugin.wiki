@@ -5,3 +5,5 @@
 ##### Group
 ##### Destination
 #### Checking for missed files
+##### Ignoring files
+##### Disable checking
