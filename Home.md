@@ -17,7 +17,7 @@ In summary, the plugin is capable of the following;
  * event script and trigger templates with [MVEL](http://mvel.codehaus.org/) 
  * operating system agnostic
 
-To apply the plugin, simply add the appropriate XML to the plugins tag within the relevant POM file.
+To apply the plugin, simply apply the following XML appropriately to your projects POM file.
 
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
