@@ -1,0 +1,4 @@
+#### mode
+#### owner
+#### group
+#### destination
