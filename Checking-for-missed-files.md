@@ -1,2 +1,0 @@
-#### Ignoring files
-#### Disable checking
