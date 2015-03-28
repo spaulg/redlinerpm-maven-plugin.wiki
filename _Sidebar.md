@@ -4,8 +4,6 @@
    * [[Default parameters|Default-parameters]]
    * [[Checking for missed files|Checking-for-missed-files]]
 * [[Packages]]
-   * [[Primary artefacts]]
-   * [[Secondary artefacts]]
    * [[Artefact names]]
    * [[RPM parameters]]
       * [[name|rpm-parameter-name]]
