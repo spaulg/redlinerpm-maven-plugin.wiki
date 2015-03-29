@@ -1,9 +1,33 @@
 
-The plugin allows the configuration to define multiple RPM packages. Each RPM package will be generated in order
-of appearance and will be attached as a primary or secondary artefact to the project.
+The plugin allows the configuration to define multiple RPM packages.
+ 
+Packages are declared using multiple package XML tags within the packages tag of the plugins configuration:
+ 
+```xml
+    ...
+    <configuration>
+        ...
+        <packages>
+            <package>
+                ...
+            </package>
+            
+            <package>
+                ...
+            </package>
+            
+            <package>
+                ...
+            </package>
+        </packages>
+        ...
+    </configuration>
+    ...
+```
 
-Attaching artefacts as primary or secondary artefacts allows them to be used in later stages of the Maven
-build lifecycle, such as the deployment phase.
+Each RPM package will be generated in order of appearance and will be attached as a primary or secondary 
+artefact to the project. Attaching artefacts as primary or secondary artefacts allows them to be used in later 
+stages of the Maven build lifecycle, such as the deployment phase.
 
 #### Primary artefacts
 Maven projects normally produce a primary artefact. This is based on the packaging type of the project and Maven
