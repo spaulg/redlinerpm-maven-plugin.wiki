@@ -175,6 +175,9 @@ be ignored to assume a sane default value.
                             <architecture>i386</architecture>
                             </operatingSystem>LINUX</operatingSystem>
                             
+                            <buildHostName>localhost</buildHostName>
+                            <packager>Simon</packager>
+                            
                             <signingKey>sign.key</signingKey>
                             <signingKeyId>key</signingKeyId>
                             <signingKeyPassPhrase>secret</signingKeyPassPhrase>
