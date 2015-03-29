@@ -25,6 +25,9 @@ Packages are declared using multiple package XML tags within the packages tag of
     ...
 ```
 
+Each package declaration contains further XML declarations to select the files for inclusion and customise the 
+packages generated.
+
 Each RPM package will be generated in order of appearance and will be attached as a primary or secondary 
 artefact to the project. Attaching artefacts as primary or secondary artefacts allows them to be used in later 
 stages of the Maven build lifecycle, such as the deployment phase.
