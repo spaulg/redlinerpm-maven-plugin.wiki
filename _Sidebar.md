@@ -3,6 +3,7 @@
    * [[Packages]]
       * [[RPM parameters|RPM-parameters]]
       * [[Package signing]]
+      * [[Relocation]]
       * [[Dependencies, obsoletes & conflicts]]
       * [[Scripting]]
       * [[Files]]
