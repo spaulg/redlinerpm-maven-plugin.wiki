@@ -118,6 +118,7 @@ an RPM file.
  </project>
 ```
 
+#### Preventing attachment of artefacts to the project
 If the attach flag is set to false, the artefact will not be attached to the project as a secondary artefact. It
 will still be generated however, which can be useful if you want to use it later in the build process.
 
