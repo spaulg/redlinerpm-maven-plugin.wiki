@@ -150,7 +150,7 @@ be ignored to assume a sane default value.
                     <defaultUser>apache</defaultUser>
                     <defaultGroup>apache</defaultGroup>
                     <defaultFileMode>0644</defaultFileMode>
-                    <defaultDestination>/var/www/${project.build.name}</defaultDestination>
+                    <defaultDestination>/var/www/${project.name}</defaultDestination>
                     
                     <performCheckingForExtraFiles>true</performCheckingForExtraFiles>
          
